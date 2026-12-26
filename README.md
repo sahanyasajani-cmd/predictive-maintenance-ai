@@ -1,6 +1,6 @@
-\# AERIS AI
+AERIS AI
 
-\### Predictive Maintenance \& Equipment Health Intelligence
+Predictive Maintenance \& Equipment Health Intelligence
 
 
 
@@ -8,7 +8,7 @@ AERIS AI is a machine learning-based predictive maintenance platform designed to
 
 
 
-\## Key Features
+Key Features
 
 
 
@@ -26,7 +26,7 @@ AERIS AI is a machine learning-based predictive maintenance platform designed to
 
 
 
-\## Machine Learning Models
+Machine Learning Models
 
 
 
@@ -40,7 +40,7 @@ AERIS AI is a machine learning-based predictive maintenance platform designed to
 
 
 
-\### Model Evaluation
+Model Evaluation
 
 
 
@@ -58,11 +58,11 @@ The capped Remaining Useful Life model was evaluated using the NASA C-MAPSS FD00
 
 
 
-\*These results are from the project's current evaluation. Performance may vary across datasets and operating conditions.\*
+These results are from the project's current evaluation. Performance may vary across datasets and operating conditions.\*
 
 
 
-\## Technology Stack
+Technology Stack
 
 
 
@@ -84,7 +84,7 @@ The capped Remaining Useful Life model was evaluated using the NASA C-MAPSS FD00
 
 
 
-\## Project Structure
+Project Structure
 
 
 
@@ -140,7 +140,7 @@ predictive-maintenance-ai/
 
 
 
-\### 1. Clone the repository
+ 1. Clone the repository
 
 
 
@@ -154,7 +154,7 @@ cd predictive-maintenance-ai
 
 
 
-\### 2. Create a virtual environment
+ 2. Create a virtual environment
 
 
 
@@ -182,7 +182,7 @@ Windows PowerShell:
 
 
 
-\### 4. Install dependencies
+ 4. Install dependencies
 
 
 
@@ -194,11 +194,11 @@ pip install -r requirements.txt
 
 
 
-\## Running the Application
+ Running the Application
 
 
 
-\### Streamlit Dashboard
+ Streamlit Dashboard
 
 
 
@@ -210,7 +210,7 @@ streamlit run dashboard/app.py
 
 
 
-\### FastAPI Backend
+ FastAPI Backend
 
 
 
@@ -242,7 +242,7 @@ The dataset is not included in this repository. Download the NASA C-MAPSS datase
 
 
 
-\## Model Artifacts
+ Model Artifacts
 
 
 
@@ -250,7 +250,7 @@ Pre-trained model files are provided in the `models/` directory.
 
 
 
-\## Disclaimer
+ Disclaimer
 
 
 
@@ -258,7 +258,7 @@ AERIS AI is an experimental machine learning project developed for predictive ma
 
 
 
-\## Author
+Author
 
 
 
